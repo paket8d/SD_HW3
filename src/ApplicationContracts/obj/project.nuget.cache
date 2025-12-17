@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "8BjnjFytSv8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\paket8d\\RiderProjects\\SD_HW3\\src\\ApplicationContracts\\ApplicationContracts.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\paket8d\\.nuget\\packages\\system.text.json\\9.0.0\\system.text.json.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

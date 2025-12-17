@@ -1,0 +1,65 @@
+﻿services:
+  postgres:
+    image: postgres:16
+    container_name: sd_hw3_pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: sd_hw3
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  filestoring:
+    build:
+      context: .
+      dockerfile: src/FileStoringService/Dockerfile
+    container_name: sd_hw3_filestoring
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+    volumes:
+      - submissions-data:/app/files
+    ports:
+      - "5088:8080"
+    depends_on:
+      - postgres
+
+  fileanalysis:
+    build:
+      context: .
+      dockerfile: src/FileAnalysisService/Dockerfile
+    container_name: sd_hw3_fileanalysis
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__Default: Host=postgres;Port=5432;Database=sd_hw3;Username=app;Password=app
+      Services__FileStore: http://filestoring:8080/
+      Services__WordCloud: https://quickchart.io/
+    ports:
+      - "5099:8080"
+    depends_on:
+      - postgres
+      - filestoring
+
+  apigateway:
+    build:
+      context: .
+      dockerfile: src/ApiGateway/Dockerfile
+    container_name: sd_hw3_apigateway
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      Services__FileStoring: http://filestoring:8080/
+      Services__FileAnalysis: http://fileanalysis:8080/
+    ports:
+      - "5080:8080"
+    depends_on:
+      - filestoring
+      - fileanalysis
+
+volumes:
+  postgres-data:
+  submissions-data:

@@ -1,0 +1,11 @@
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\bin\Debug\net9.0\ApplicationContracts.deps.json
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\bin\Debug\net9.0\ApplicationContracts.dll
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\bin\Debug\net9.0\ApplicationContracts.pdb
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\obj\Debug\net9.0\ApplicationContracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\obj\Debug\net9.0\ApplicationContracts.AssemblyInfoInputs.cache
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\obj\Debug\net9.0\ApplicationContracts.AssemblyInfo.cs
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\obj\Debug\net9.0\ApplicationContracts.csproj.CoreCompileInputs.cache
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\obj\Debug\net9.0\ApplicationContracts.dll
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\obj\Debug\net9.0\refint\ApplicationContracts.dll
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\obj\Debug\net9.0\ApplicationContracts.pdb
+C:\Users\paket8d\RiderProjects\SD_HW3\src\ApplicationContracts\obj\Debug\net9.0\ref\ApplicationContracts.dll
